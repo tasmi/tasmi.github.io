@@ -9,6 +9,8 @@ I maintain a set of freely available [Google Earth Engine codes](https://github.
 
 ## Peer Reviewed Journal Articles
 
+| **Pre-Prints**
+* | **T Smith**, B Bookhagen, and A Rheinwalt. "Warm antecedent conditions before two destructive Himalayan disasters." EarthArXiv (2026). [https://doi.org/10.31223/X5XJ9Q](https://doi.org/10.31223/X5XJ9Q)
 | **2026**
 33 | **T Smith**, A Morr, C Schötz, and N Boers. "Estimating the Resilience of Non-Stationary Systems." Nature Communications 17, 11286 (2026). [https://doi.org/10.1038/s41467-026-78489-7](https://doi.org/10.1038/s41467-026-78489-7)
 32 | Z Guo, J Wang, **T Smith**, W Li, K Zhang, J Wu, Y Zhou, and P Gong. "Widespread reversal of vegetation resilience in permafrost ecosystems." Nature Plants (2026). [https://doi.org/10.1038/s41477-026-02462-x](https://doi.org/10.1038/s41477-026-02462-x)
