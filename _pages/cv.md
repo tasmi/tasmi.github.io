@@ -11,7 +11,9 @@ redirect_from:
 
 | Year | Position |
 |:----:|:--------:|
-| Since Feb. 2018 | Research Scientist and Lecturer, Earth Remote Sensing, Uni. Potsdam, Potsdam, Germany |
+| Since Dec. 2026 | Research Staff, Joint Research Centre, Ispra, Italy |
+| 2018 -- 2026 | Research Scientist and Lecturer, Earth Remote Sensing, Uni. Potsdam, Potsdam, Germany |
+| 2026 | Research Staff, ClimTip Project, TU Munich, Munich, Germany |
 | 2014 -- 2018 | PhD Candidate and Teaching Assistant, Uni. Potsdam, Potsdam, Germany |
 | 2013 -- 2018 | Independent Consultant, Climate Hazard Analysis for International Development |
 | Summer 2013  | Natural Hazards Research Fellow, Earth Research Insitute, UC Santa Barbara |
